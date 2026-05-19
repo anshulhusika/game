@@ -214,8 +214,8 @@ function RealisticCake({ blown, onCut, isCut }) {
       )}
       {blown && !isCut && (
         <g>
-          <rect x="80" y="244" width="180" height="30" rx="15" fill="rgba(255,255,255,0.1)" stroke="#f9a8d4" strokeWidth="1" />
-          <text x="170" y="264" textAnchor="middle" fill="#fce4ec" fontSize="11" fontWeight="500" letterSpacing="1.5" style={{userSelect:"none"}}>CLICK CAKE TO CUT ✂</text>
+          <rect x="80" y="220" width="180" height="30" rx="15" fill="rgba(255,255,255,0.1)" stroke="#f9a8d4" strokeWidth="1" />
+          <text x="170" y="238" textAnchor="middle" fill="#fce4ec" fontSize="11" fontWeight="500" letterSpacing="1.5" style={{userSelect:"none"}}>CLICK CAKE TO CUT ✂</text>
         </g>
       )}
     </svg>
